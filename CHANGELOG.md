@@ -1,3 +1,7 @@
+## 1.12.0 - 2027-01-01
+
+- Merged pull request #227.
+
 ## 1.11.0 - 2027-01-01
 
 - Merged pull request #226.
